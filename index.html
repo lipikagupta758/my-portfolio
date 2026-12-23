@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lipika Gupta | Freelance Java Backend Developer</title>
+<meta name="description" content="Freelance Java backend development: Spring Boot APIs, microservices, Kafka and security fixes.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f5f7fb;--card:#fff;--ink:#14213d;--mute:#51607a;--acc:#1d4ed8}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1729;--card:#19243d;--ink:#edf1fa;--mute:#a9b6d0;--acc:#93b4ff}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:1.08rem/1.6 "Source Sans 3",system-ui,sans-serif}
+.w{max-width:64rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3,legend,summary{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(2.4rem,7vw,4.6rem);letter-spacing:-.02em}h2{font-size:2rem;margin-bottom:1.4rem}
+a{color:inherit}a:focus-visible,summary:focus-visible{outline:3px solid #ffd166;outline-offset:3px}
+.dark{background:#14213d;color:#fff}.dark .m{color:#b9c6e0}
+nav{display:flex;flex-wrap:wrap;gap:1.2rem;padding:1.2rem 0}nav b{margin-right:auto}nav a{text-decoration:none}
+header{padding:2.5rem 0}header p{font-size:1.25rem;max-width:34rem;margin-top:1rem;color:#b9c6e0}
+.m{color:var(--mute)}
+.lab{display:grid;grid-template-columns:1fr 1.2fr;gap:2.5rem;padding-bottom:3.5rem}
+fieldset{border:0}legend{font-size:1.4rem;font-weight:800}
+.lab label{display:block;margin-top:.6rem;padding:.6rem .8rem;border:1px solid #4a5d8a;border-radius:8px;cursor:pointer}
+label:has(:checked){border-color:#ffd166;background:#22335c}
+input{accent-color:#ffd166;margin-right:.6rem}
+.flow{text-align:center}.node{border:2px solid #93b4ff;border-radius:8px;padding:.5rem;font-weight:600}
+.wire{height:30px;width:2px;background:#4a5d8a;margin:auto;position:relative}
+.wire::after{content:"";position:absolute;left:-4px;width:10px;height:10px;border-radius:50%;background:#ffd166;animation:go 1.4s linear infinite}
+@keyframes go{from{top:0}to{top:20px}}
+.btn{display:inline-block;margin-top:1.3rem;background:#ffd166;color:#14213d;padding:.75rem 1.3rem;border-radius:8px;font-weight:600;text-decoration:none}
+section{padding:3.5rem 0}
+details{background:var(--card);border-radius:12px;padding:1.1rem 1.3rem;margin-bottom:.8rem}
+summary{cursor:pointer;font-size:1.3rem;font-weight:600}details p{margin-top:.7rem;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.2rem}
+.case{background:var(--card);border-radius:14px;padding:1.4rem;border-top:6px solid var(--acc)}
+.case p{margin:.6rem 0 1rem}.chips span{display:inline-block;border:1px solid var(--acc);border-radius:99px;padding:0 .7rem;margin:0 .3rem .4rem 0;font-size:.9rem}
+.case a{color:var(--acc);font-weight:600}
+@media(max-width:700px){.lab{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wire::after{animation:none;top:10px}}
+.links{display:flex;flex-wrap:wrap;gap:.8rem}.btn.alt{background:transparent;color:#fff;border:2px solid #93b4ff}.btn.alt:hover{background:#22335c}
+
+/* Help: questions on an accent rail */
+#help details{border-radius:0;background:none;border-left:4px solid var(--acc)}#help details[open]{background:var(--card)}
+/* Deliverables: a ticked checklist */
+#get .grid{gap:0 2.5rem}#get .case{background:none;border:0;border-bottom:2px dashed var(--acc);border-radius:0;padding:1rem 0 0 2.6rem;position:relative}
+#get .case::before{content:"✓";position:absolute;left:0;top:.8rem;width:1.8rem;height:1.8rem;border-radius:50%;background:#ffd166;color:#14213d;text-align:center;font-weight:700}
+/* Working together: tickets */
+#together .case{border:2px dashed var(--acc);border-radius:24px;text-align:center}#together h3{font-size:1.7rem;color:var(--acc)}
+/* Questions: a chat */
+#faq details{max-width:40rem;border-radius:18px 18px 18px 2px}
+footer{color:var(--mute);border-top:1px solid rgba(128,128,128,.35);margin-top:2.5rem;padding:1.8rem 0 2.2rem;font-size:.98rem}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem 2rem}footer b{color:var(--ink)}footer a{margin-right:1.2rem;color:var(--ink)}footer a:last-child{margin-right:0}
+
+
+#skills .sub{margin:-.8rem 0 1.4rem;color:var(--mute)}
+#skills .case{border:1px solid rgba(128,128,128,.35);border-top:1px solid rgba(128,128,128,.35);border-radius:12px;background:var(--card)}
+#skills h3::before{content:"";display:inline-block;width:.6rem;height:.6rem;border-radius:50%;background:var(--acc);margin-right:.6rem}
+#skills p{margin:.5rem 0 0;color:var(--mute)}
+#contact{padding:2rem 1.25rem 0}.panel{background:#14213d;color:#fff;border-radius:22px;padding:3.5rem 1.5rem;text-align:center}
+.panel h2{margin-bottom:.8rem}.panel .m{max-width:34rem;margin:0 auto}.panel .btn{margin:1.6rem 0 0}.panel .links{justify-content:center;margin-top:1.4rem}
+#work .grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:700px){#work .grid{grid-template-columns:1fr}}
+#contact{max-width:none;padding:0;margin-top:1rem}.panel{border-radius:0;padding:4rem 1.5rem}
+#work .case b{color:var(--acc);font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:1.02rem}
+nav a{padding:.3rem 0}
+nav b{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:1.2rem}
+fieldset{padding:0;margin:0;min-width:0}
+@media(max-width:700px){
+  nav{gap:.4rem 1.1rem;padding:1rem 0}
+  nav b{flex-basis:100%;margin-right:0}
+  nav a{font-size:.98rem}
+  header{padding:1.5rem 0 2rem}
+  header p{font-size:1.1rem}
+  h1{font-size:2.3rem}
+  .lab{gap:1.5rem;padding-bottom:2.5rem}
+}
+@media(max-width:380px){
+  nav a{font-size:.9rem}
+  h1{font-size:2rem}
+}
+</style></head><body id="top">
+<div class="dark"><div class="w"><nav><b>Lipika Gupta</b><a href="#help">How I help</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header><h1>Let’s sketch your backend.</h1><p>I’m Lipika, a freelance Java developer. Start building the picture below, then send it to me.</p></header>
+<div class="lab"><fieldset id="pick"><legend>Design your backend</legend><p class="m">Tick what you need and watch it take shape.</p><label><input type="checkbox" value="api" data-n="REST API" checked>REST API</label><label><input type="checkbox" value="auth" data-n="User login and roles" checked>User login and roles</label><label><input type="checkbox" value="db" data-n="Database" checked>Database</label><label><input type="checkbox" value="kafka" data-n="Background events (Kafka)">Background events (Kafka)</label><label><input type="checkbox" value="cloud" data-n="Docker and AWS deployment">Docker and AWS deployment</label></fieldset>
+<div class="flow" aria-live="polite"><div id="flow"></div><a class="btn" id="send" href="mailto:lipikagupta758@gmail.com">Email me this plan</a></div></div>
+</div></div>
+<div class="w"><section id="help"><h2>Which one sounds like you?</h2><details><summary>“I have an idea or an app, but no backend.”</summary><p>I build the Spring Boot API and database behind it, with secure login.</p></details><details><summary>“My Java app has security warnings.”</summary><p>I review CWE findings and vulnerable libraries, then fix them and explain what changed.</p></details><details><summary>“Slow tasks are holding everything up.”</summary><p>Where it helps, I move that work into the background with Apache Kafka.</p></details><details><summary>“Something breaks and nobody knows where.”</summary><p>I add integration tests and OpenTelemetry tracing so problems are easier to find.</p></details></section>
+<section id="work"><h2>Projects</h2><div class="grid"><article class="case"><h3>Quiz platform</h3><p><b>The problem</b><br>Running quizzes and marking answers by hand takes time and invites mistakes.</p><p><b>What I built</b><br>Separate services for quizzes and questions, with automatic scoring behind one API gateway.</p><p><b>What it shows</b><br>Microservice design and service-to-service communication.</p><a href="https://github.com/lipikagupta758/quiz-app-microservices">View the code</a></article><article class="case"><h3>Job portal API</h3><p><b>The problem</b><br>Job posts need to be easy to manage, but only by people who are allowed to.</p><p><b>What I built</b><br>An API to create, edit and remove posts with images, protected by login and deployed on AWS.</p><p><b>What it shows</b><br>API design, security and deployment.</p><a href="https://github.com/lipikagupta758/job-portal-rest">View the code</a></article><article class="case"><h3>Currency Exchange System</h3><p><b>The problem</b><br>A system that converts currencies has to keep working when one of its parts is slow or fails.</p><p><b>What I built</b><br>Spring Boot microservices for exchange rates and currency conversion, joined by a Eureka registry and an API gateway. The exchange service uses Resilience4j retry, rate limiting and circuit breaker, and Zipkin traces each request.</p><p><b>What it shows</b><br>Service discovery, gateway routing, fault tolerance and request tracing.</p><a href="https://github.com/lipikagupta758/currex-microservies">View the code</a></article><article class="case"><h3>Food delivery platform</h3><p><b>The problem</b><br>People want to find restaurants nearby, and vendors need one place to run their menu.</p><p><b>What I built</b><br>A backend for vendors and users with email activation, ordering, earnings and location search. It has Google Maps location search and radius filtering using PostGIS and GDAL, helping users discover nearby restaurants.</p><p><b>What it shows</b><br>Role-based features, location queries and data modelling.</p><a href="https://github.com/lipikagupta758/MerryMeals">View the code</a></article></div></section><section id="skills"><h2>Skills</h2><p class="sub">The tools I use every day.</p><div class="grid"><article class="case"><h3>Java and Spring Boot</h3><p>REST APIs and business logic with a clear, layered structure.</p></article><article class="case"><h3>Spring Security</h3><p>Login, roles and protection for your endpoints.</p></article><article class="case"><h3>Apache Kafka</h3><p>Events that let services work without waiting on each other.</p></article><article class="case"><h3>Databases</h3><p>PostgreSQL, MySQL and Redis, using JPA and Hibernate.</p></article><article class="case"><h3>Cloud and delivery</h3><p>Docker, Jenkins and AWS.</p></article><article class="case"><h3>Quality</h3><p>Integration tests, OpenTelemetry and fixing security findings.</p></article></div></section><section id="get"><h2>What you get with every project</h2><div class="grid"><article class="case"><h3>A written scope</h3><p>You know what is included before work starts.</p></article><article class="case"><h3>Regular updates</h3><p>Plain-language progress notes and early demos.</p></article><article class="case"><h3>Readable code</h3><p>Clean structure that another developer can pick up.</p></article><article class="case"><h3>Security in mind</h3><p>Input checks, access control and dependency checks.</p></article><article class="case"><h3>A clean handover</h3><p>Source code, setup steps and API notes.</p></article><article class="case"><h3>Honest advice</h3><p>If something is risky or unnecessary, I’ll say so.</p></article></div></section><section id="together"><h2>Working together</h2><div class="grid"><article class="case"><h3>Part-time</h3><p>We agree my weekly availability and milestones up front.</p></article><article class="case"><h3>Fixed or hourly</h3><p>Quoted in writing before any code.</p></article><article class="case"><h3>Remote</h3><p>We work over email and calls at times agreed in advance.</p></article></div></section><section id="faq"><h2>Common questions</h2><details><summary>What should I send first?</summary><p>What you want to build, your deadline and a rough budget.</p></details><details><summary>Can you work on existing code?</summary><p>Yes. I start by reading it and telling you what I find.</p></details><details><summary>Do you build the front end too?</summary><p>My focus is the backend. I can provide documented APIs for your front-end developer.</p></details></section></div>
+<section id="contact" class="w"><div class="panel"><h2>Tell me what you’re building</h2><p class="m" style="color:#b9c6e0">We agree the scope, timeline and price before I write code. You get the source and instructions to run it.</p>
+<a class="btn" href="mailto:lipikagupta758@gmail.com?subject=Java%20backend%20project">Email me</a>
+<p class="links"><a class="btn alt" href="https://www.linkedin.com/in/lipika-gupta-b20929203/">LinkedIn</a><a class="btn alt" href="https://github.com/lipikagupta758">GitHub</a></p></div></section>
+<footer><div class="w"><div><b>Lipika Gupta</b><br>Freelance Java backend developer</div>
+<div><a href="mailto:lipikagupta758@gmail.com">Email</a><a href="https://www.linkedin.com/in/lipika-gupta-b20929203/">LinkedIn</a><a href="https://github.com/lipikagupta758">GitHub</a></div>
+<div>© 2026 Lipika Gupta · <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">Back to top</a></div></div></footer>
+<script>
+const boxes=[...document.querySelectorAll('#pick input')];
+function draw(){
+ const on=boxes.filter(b=>b.checked), has=v=>on.some(b=>b.value===v);
+ const n=['Your app or website'];
+ if(has('auth'))n.push('Spring Security checks who is asking');
+ if(has('api'))n.push('Spring Boot REST API');
+ if(has('kafka'))n.push('Kafka queues the slower work');
+ if(has('db'))n.push('PostgreSQL or MySQL stores the data');
+ let h=n.map(x=>'<div class="node">'+x+'</div>').join('<div class="wire"></div>');
+ if(has('cloud'))h+='<p style="margin-top:1rem">All packaged with Docker and running on AWS</p>';
+ document.getElementById('flow').innerHTML=h;
+ const body='Hi Lipika,\n\nI need: '+(on.map(b=>b.dataset.n).join(', ')||'help with a backend')+'.\n\nAbout my project:\nTimeline:\n';
+ document.getElementById('send').href='mailto:lipikagupta758@gmail.com?subject='+encodeURIComponent('Java backend project')+'&body='+encodeURIComponent(body);
+}
+boxes.forEach(b=>b.addEventListener('change',draw));draw();
+</script></body></html>
